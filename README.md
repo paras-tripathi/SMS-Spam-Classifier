@@ -8,7 +8,7 @@
 
 > An AI-powered email spam classifier that instantly detects whether an email is spam or legitimate — built with Python, Scikit-learn, and deployed with Streamlit.
 
-🔗 **[Live Demo →](https://spamshield1.streamlit.app/)** *(replace with your Streamlit URL after deployment)*
+🔗 **[Live Demo →](https://spamshield1.streamlit.app/)**
 
 ---
 
